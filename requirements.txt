@@ -1,0 +1,17 @@
+
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+plotly
+streamlit==1.43.1
+openpyxl
+xgboost
+catboost
+shap
+pymongo
+joblib
+scipy
+python-dotenv
+bcrypt

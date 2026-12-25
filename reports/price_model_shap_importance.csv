@@ -1,0 +1,96 @@
+Feature,Mean_Absolute_SHAP
+yr_mfr,97100.72508230069
+body_type_hatchback,94289.01898092733
+body_type_sedan,29052.94711423189
+fuel_type_petrol,26523.62541612453
+transmission_automatic,15084.799333124445
+car_age,14302.067093711981
+make_toyota,13671.126792398767
+transmission_manual,13208.558699870153
+model_freq,12403.435610640216
+car_name_freq,12096.005650138497
+kms_run,11947.452404208554
+body_type_luxury sedan,11799.42142747198
+make_bmw,11477.034589435027
+body_type_suv,9325.126272130496
+body_type_luxury suv,9092.139041424447
+variant_freq,9034.832414254091
+registered_state_delhi,8479.887798082445
+make_maruti,7905.686363489927
+registered_state_karnataka,7618.461090567662
+make_renault,5140.181429444624
+make_hyundai,4500.502664542759
+fuel_type_petrol & cng,3936.9024389876854
+registered_state_maharashtra,3832.1053459335862
+reserved_True,3642.6889839940254
+times_viewed,3604.1683319229787
+make_mercedes benz,3094.603377566806
+total_owners,3058.066532021325
+ad_year,2705.1125211852464
+ad_month,2606.2051223402827
+registered_city_freq,2577.133700894089
+make_honda,2357.106546522814
+registered_state_uttar pradesh,2053.6337597559295
+make_volkswagen,1575.9580422079514
+kms_per_year,1524.8633983714599
+registered_state_haryana,1395.6607479688312
+city_bengaluru,1175.3346120427461
+registered_state_tamil nadu,1148.8725903564855
+registered_state_telangana,1065.12271168233
+rto_freq,1006.2986199080224
+make_tata,901.9459153675205
+make_mahindra,762.5387436926812
+make_kia,717.2067870505225
+fitness_certificate_True,698.4311651489577
+make_mg,645.1266733804453
+city_ghaziabad,618.2150197544395
+make_ford,600.2681012009759
+registered_state_gujarat,558.3766666408718
+car_rating_great,539.3442125055095
+city_hyderabad,524.9005720073394
+source_inperson_sale,465.9050838489694
+city_mumbai,401.94388692896996
+city_new delhi,398.8602075891326
+make_datsun,385.13251930506414
+make_chevrolet,319.0468104765338
+is_hot_True,304.9572331125091
+car_rating_good,272.94162456200996
+source_online,224.7808485528322
+fuel_type_petrol & lpg,149.52252206754343
+city_chennai,142.53697202730976
+assured_buy_True,136.7738574690868
+make_skoda,129.33352557613375
+city_gurgaon,96.55029059148738
+source_customer_to_customer,67.27286790792274
+city_lucknow,55.2669305489736
+car_availability_in_transit,44.89520886148298
+car_availability_in_stock,28.94485798108703
+warranty_avail_True,16.922618109511173
+city_kolkata,8.844205317343722
+city_noida,5.548693527595333
+city_pune,5.359823859899734
+fuel_type_electric,0.0
+city_faridabad,0.0
+registered_state_andhra pradesh,0.0
+registered_state_west bengal,0.0
+registered_state_uttarakhand,0.0
+registered_state_chandigarh,0.0
+registered_state_chhattisgarh,0.0
+registered_state_jharkhand,0.0
+registered_state_punjab,0.0
+make_fiat,0.0
+registered_state_rajasthan,0.0
+make_mitsubishi,0.0
+make_nissan,0.0
+make_jeep,0.0
+make_jaguar,0.0
+make_isuzu,0.0
+make_mahindra renault,0.0
+make_ssangyong,0.0
+make_opel,0.0
+make_volvo,0.0
+car_availability_out_of_stock,0.0
+car_availability_pickup_pending,0.0
+car_rating_fair,0.0
+car_rating_overpriced,0.0
+fitness_certificate_Unknown,0.0

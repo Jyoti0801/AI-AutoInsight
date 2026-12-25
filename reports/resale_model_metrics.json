@@ -1,0 +1,21 @@
+{
+    "model": "RandomForestRegressor",
+    "target": "sale_price",
+    "records_used": 7395,
+    "features": [
+        "vehicle_age",
+        "kms_run",
+        "total_owners",
+        "make",
+        "model",
+        "fuel_type",
+        "body_type",
+        "transmission",
+        "city"
+    ],
+    "mae": 45198.334866913116,
+    "rmse": 74045.7730035196,
+    "r2": 0.9263140100112074,
+    "reference_year_for_vehicle_age": 2026,
+    "target_interpretation": "Estimated recorded used-car market price; not verified future resale price"
+}

@@ -1,0 +1,21 @@
+{
+    "project": "AI-AutoInsight",
+    "module": "Used Car Recommendation",
+    "original_records": 7396,
+    "usable_recommendation_records": 7395,
+    "excluded_suspicious_price_records": 1,
+    "price_column": "sale_price",
+    "ranking_method": "Rule-based weighted recommendation score",
+    "score_weights": {
+        "vehicle_age": 0.35,
+        "mileage": 0.3,
+        "budget_savings": 0.2,
+        "ownership": 0.15
+    },
+    "reference_year": 2026,
+    "limitations": [
+        "The recommendation score is a heuristic, not a trained ML probability.",
+        "Vehicle condition and listing accuracy are not verified.",
+        "New-car comparisons require a separate current price dataset."
+    ]
+}

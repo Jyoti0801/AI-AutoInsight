@@ -1,0 +1,91 @@
+{
+    "project": "AI-AutoInsight",
+    "module": "Maintenance Risk Detection",
+    "model": "RandomForestClassifier",
+    "accuracy": 0.9601351351351352,
+    "training_records": 5916,
+    "testing_records": 1480,
+    "risk_classes": [
+        "Low",
+        "Moderate",
+        "High"
+    ],
+    "classification_report": {
+        "Low": {
+            "precision": 0.9610778443113772,
+            "recall": 1.0,
+            "f1-score": 0.9801526717557252,
+            "support": 321.0
+        },
+        "Moderate": {
+            "precision": 0.9942263279445728,
+            "recall": 0.940983606557377,
+            "f1-score": 0.9668725435148793,
+            "support": 915.0
+        },
+        "High": {
+            "precision": 0.8535714285714285,
+            "recall": 0.9795081967213115,
+            "f1-score": 0.9122137404580153,
+            "support": 244.0
+        },
+        "accuracy": 0.9601351351351352,
+        "macro avg": {
+            "precision": 0.9362918669424595,
+            "recall": 0.9734972677595627,
+            "f1-score": 0.9530796519095399,
+            "support": 1480.0
+        },
+        "weighted avg": {
+            "precision": 0.9638476396382869,
+            "recall": 0.9601351351351352,
+            "f1-score": 0.9607415794739581,
+            "support": 1480.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            321,
+            0,
+            0
+        ],
+        [
+            13,
+            861,
+            41
+        ],
+        [
+            0,
+            5,
+            239
+        ]
+    ],
+    "features": [
+        "car_name",
+        "yr_mfr",
+        "fuel_type",
+        "kms_run",
+        "city",
+        "body_type",
+        "transmission",
+        "variant",
+        "assured_buy",
+        "registered_city",
+        "registered_state",
+        "is_hot",
+        "rto",
+        "source",
+        "make",
+        "model",
+        "car_availability",
+        "total_owners",
+        "fitness_certificate",
+        "reserved",
+        "warranty_avail",
+        "vehicle_age"
+    ],
+    "limitations": [
+        "Risk labels were derived from rule-based indicators.",
+        "Performance measures agreement with existing labels, not verified mechanical faults."
+    ]
+}

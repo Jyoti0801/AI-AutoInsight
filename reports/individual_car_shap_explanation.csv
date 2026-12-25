@@ -1,0 +1,96 @@
+Feature,Feature_Value,SHAP_Value,Impact
+body_type_hatchback,1.0,-92849.48805741867,Decreases prediction
+yr_mfr,2016.0,81177.02734206714,Increases prediction
+variant_freq,0.0008112493239588,20262.3261521536,Increases prediction
+fuel_type_petrol,1.0,-18791.935285579017,Decreases prediction
+car_name_freq,0.0020281233098972,-11008.307948719064,Decreases prediction
+body_type_sedan,0.0,10592.955438188746,Increases prediction
+body_type_luxury suv,0.0,-9713.294565894055,Decreases prediction
+registered_state_maharashtra,1.0,7635.775802451926,Increases prediction
+make_toyota,0.0,-7445.829267466364,Decreases prediction
+make_maruti,0.0,7215.106117911921,Increases prediction
+model_freq,0.0020281233098972,-7031.279856228585,Decreases prediction
+car_age,5.0,-6990.604271757572,Decreases prediction
+registered_state_delhi,0.0,6727.860937454073,Increases prediction
+make_hyundai,1.0,5680.445325102246,Increases prediction
+make_renault,0.0,5584.577560298977,Increases prediction
+body_type_suv,0.0,-5015.443596503095,Decreases prediction
+transmission_manual,1.0,-4938.598946156837,Decreases prediction
+transmission_automatic,0.0,-4747.057439246667,Decreases prediction
+registered_state_karnataka,0.0,-4590.677668469235,Decreases prediction
+kms_run,41282.0,3924.486600500302,Increases prediction
+body_type_luxury sedan,0.0,-2840.5356513277957,Decreases prediction
+total_owners,1.0,2794.3788341809855,Increases prediction
+fuel_type_petrol & cng,0.0,2671.9076201896532,Increases prediction
+make_mercedes benz,0.0,-2587.754583229284,Decreases prediction
+make_honda,0.0,-2400.436492225177,Decreases prediction
+reserved_True,0.0,1916.8149410778276,Increases prediction
+make_volkswagen,0.0,-1827.653246199609,Decreases prediction
+registered_city_freq,0.0627366143861546,1644.9996453502933,Increases prediction
+ad_year,2021.0,1561.5546887914672,Increases prediction
+make_tata,0.0,1250.6267662501148,Increases prediction
+car_rating_great,1.0,1187.1881034195258,Increases prediction
+city_bengaluru,0.0,-1100.2982720100126,Decreases prediction
+ad_month,2.0,-1038.673564688426,Decreases prediction
+registered_state_tamil nadu,0.0,-913.8664978062723,Decreases prediction
+make_mahindra,0.0,787.0058404057118,Increases prediction
+registered_state_haryana,0.0,786.287169678051,Increases prediction
+make_mg,0.0,-777.0639991203863,Decreases prediction
+city_hyderabad,0.0,-667.3431340663832,Decreases prediction
+registered_state_uttar pradesh,0.0,639.0955451091673,Increases prediction
+registered_state_telangana,0.0,-636.5990340953567,Decreases prediction
+fitness_certificate_True,1.0,614.7502846396496,Increases prediction
+make_kia,0.0,-556.612566859393,Decreases prediction
+times_viewed,1294.0,547.8296420954292,Increases prediction
+make_datsun,0.0,500.37622541931086,Increases prediction
+make_bmw,0.0,-485.96332403780286,Decreases prediction
+make_ford,0.0,485.48620364061804,Increases prediction
+kms_per_year,8256.4,-413.24866901453953,Decreases prediction
+city_mumbai,1.0,325.5044828979779,Increases prediction
+city_new delhi,0.0,287.78541329331176,Increases prediction
+registered_state_gujarat,0.0,205.7779853103727,Increases prediction
+make_chevrolet,0.0,148.36904434926092,Increases prediction
+city_chennai,0.0,-131.84146263601255,Decreases prediction
+fuel_type_petrol & lpg,0.0,118.81784696874787,Increases prediction
+is_hot_True,1.0,118.77125959354957,Increases prediction
+source_online,0.0,104.19301539068248,Increases prediction
+car_rating_good,0.0,-99.13113081849829,Decreases prediction
+rto_freq,0.0287993510005408,98.27551743727038,Increases prediction
+city_ghaziabad,0.0,86.56232417000099,Increases prediction
+source_inperson_sale,1.0,-80.24226776701028,Decreases prediction
+source_customer_to_customer,0.0,-79.33472536499389,Decreases prediction
+make_skoda,0.0,72.40560648511232,Increases prediction
+city_gurgaon,0.0,-66.09386601755452,Decreases prediction
+city_lucknow,0.0,32.90315191750166,Increases prediction
+car_availability_in_stock,1.0,-17.71944533837464,Decreases prediction
+car_availability_in_transit,0.0,13.363815827423235,Increases prediction
+warranty_avail_True,0.0,11.215663772484364,Increases prediction
+city_pune,0.0,8.271432194006534,Increases prediction
+city_kolkata,0.0,5.863136730140816,Increases prediction
+assured_buy_True,1.0,-4.228780795619682,Decreases prediction
+city_noida,0.0,0.8631043554801594,Increases prediction
+fuel_type_electric,0.0,0.0,No impact
+city_faridabad,0.0,0.0,No impact
+registered_state_andhra pradesh,0.0,0.0,No impact
+registered_state_west bengal,0.0,0.0,No impact
+registered_state_uttarakhand,0.0,0.0,No impact
+registered_state_chandigarh,0.0,0.0,No impact
+registered_state_chhattisgarh,0.0,0.0,No impact
+registered_state_jharkhand,0.0,0.0,No impact
+registered_state_punjab,0.0,0.0,No impact
+make_fiat,0.0,0.0,No impact
+registered_state_rajasthan,0.0,0.0,No impact
+make_mitsubishi,0.0,0.0,No impact
+make_nissan,0.0,0.0,No impact
+make_jeep,0.0,0.0,No impact
+make_jaguar,0.0,0.0,No impact
+make_isuzu,0.0,0.0,No impact
+make_mahindra renault,0.0,0.0,No impact
+make_ssangyong,0.0,0.0,No impact
+make_opel,0.0,0.0,No impact
+make_volvo,0.0,0.0,No impact
+car_availability_out_of_stock,0.0,0.0,No impact
+car_availability_pickup_pending,0.0,0.0,No impact
+car_rating_fair,0.0,0.0,No impact
+car_rating_overpriced,0.0,0.0,No impact
+fitness_certificate_Unknown,0.0,0.0,No impact

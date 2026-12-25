@@ -1,0 +1,236 @@
+Feature,Mean_SHAP_Importance
+cat__body_type_hatchback,127416.87887957203
+num__vehicle_age,106603.71131546979
+cat__body_type_sedan,52915.587807927084
+num__kms_run,16152.206802371435
+cat__transmission_automatic,15805.33154819268
+cat__model_swift,14899.663027689847
+cat__transmission_manual,12095.089713866704
+cat__city_bengaluru,9404.070415561742
+cat__fuel_type_diesel,7565.577775297237
+cat__make_toyota,7101.182373183126
+cat__model_baleno,7034.063382678147
+cat__body_type_luxury suv,6913.435575979095
+cat__make_maruti,6279.452882120088
+cat__body_type_suv,5463.710738392378
+cat__make_bmw,5455.242600562569
+cat__city_new delhi,5407.536420535871
+cat__model_i20 active,5367.181566787904
+cat__make_mercedes benz,4675.69249604437
+cat__model_eeco,4488.103184280336
+cat__model_innova,4218.7174425852245
+cat__make_hyundai,3930.703572741358
+cat__body_type_luxury sedan,3803.297758699703
+cat__city_mumbai,3667.049258992259
+cat__model_i20,3647.080801052015
+cat__model_creta,3310.120278797338
+cat__model_elite i20,3277.691698735798
+cat__fuel_type_petrol,2841.8393551472113
+cat__city_hyderabad,2795.044778578882
+cat__city_chennai,2527.099897659589
+cat__model_fortuner,2461.23460815802
+cat__model_ertiga,2331.2435092835144
+cat__make_honda,2304.5742612112
+cat__make_volkswagen,2211.3170668383996
+cat__model_verna,2076.116440367866
+cat__model_jazz,1795.5700284335762
+num__total_owners,1736.3717549551561
+cat__model_innova crysta,1723.8465001516058
+cat__model_city,1632.548419373316
+cat__model_alto 800,1497.4225937046408
+cat__model_grand i10,1358.390740199625
+cat__city_pune,1229.314451692339
+cat__city_noida,1074.2741465270951
+cat__model_eon,1070.3551699283694
+cat__body_type_Unknown,1061.66534398056
+cat__make_audi,1006.2819503608614
+cat__model_alto k10,1001.2544923311564
+cat__model_scorpio,934.2201426349775
+cat__model_alto,932.3528711578825
+cat__model_polo,832.3989380142191
+cat__make_mg,808.8600585857782
+cat__model_civic,793.4583745296975
+cat__model_ciaz,760.7989733550037
+cat__model_amaze,752.3966572546205
+cat__city_gurgaon,741.6784006158798
+cat__make_mahindra,739.081792554326
+cat__make_renault,646.3292512457576
+cat__model_xuv500,603.7689447829255
+cat__city_ghaziabad,580.1351037900422
+cat__make_kia,513.8447137940135
+cat__model_nano,509.780287239656
+cat__model_celerio,508.39861644568555
+cat__model_i10,497.70691607055625
+cat__model_5 series,497.29606778185837
+cat__model_seltos,477.4245257847805
+cat__model_kuv100,470.69894344882624
+cat__model_wagon r 1.0,424.6660117620298
+cat__transmission_Unknown,392.0241344991888
+cat__make_chevrolet,381.50267304945953
+cat__city_ahmedabad,361.7260497303274
+cat__model_omni e,351.5119116274961
+cat__model_new santro,349.2908471266216
+cat__model_ignis,331.1793363377888
+cat__model_hexa,326.83774064744364
+cat__model_etios,324.8474453501809
+cat__make_ford,306.71417849813884
+cat__model_kwid,305.9912044522116
+cat__model_corolla altis,281.237591160874
+cat__make_tata,269.92458388372773
+cat__model_vento,262.4814124361316
+cat__model_swift dzire,262.4061266485922
+cat__model_redi go,231.281958063432
+cat__model_tiago,231.088817607277
+cat__model_ritz,214.98729294762074
+cat__make_skoda,203.33550711756092
+cat__model_xcent,202.11276764714844
+cat__model_santro xing,198.4037872587377
+cat__fuel_type_petrol & cng,176.9956613992827
+cat__model_grand i10 nios,165.73351749236264
+cat__model_c class,164.28286671418238
+cat__model_jetta,158.58675800633696
+cat__model_harrier,149.24911182960105
+cat__model_a4,132.4700599245412
+cat__model_hector,128.64933710236977
+cat__city_faridabad,126.99850188364982
+cat__make_datsun,124.68375511781112
+cat__model_tuv300,124.38811610270564
+cat__model_e class,122.08317086367913
+cat__model_vitara brezza,120.80730854181222
+cat__model_new elantra,114.08478138487843
+cat__model_q3,99.31335206889518
+cat__model_3 series,93.47660713051916
+cat__model_safari,92.35594765680474
+cat__model_accord,91.61735785764162
+cat__model_etios liva,87.06104062203443
+cat__model_accent,86.90485177693428
+cat__model_quanto,80.47058303227544
+cat__model_new  wagon-r,77.86019354917369
+cat__model_ecosport,73.08536287016014
+cat__model_ameo,68.23284327698019
+cat__model_superb,63.01634202801042
+cat__model_duster,62.43753485534222
+cat__model_sx4,61.81342802155251
+cat__model_compass,58.69423086073143
+cat__model_dzire,57.13078757538265
+cat__model_glanza,56.61929823353993
+cat__model_camry,50.589672105340085
+cat__model_zen estilo,47.89965542624324
+cat__model_marazzo,45.36916592905548
+cat__make_jeep,44.03379635559408
+cat__model_figo,41.293553568485635
+cat__model_freestyle,41.123514055571974
+cat__model_triber,41.08572738917748
+cat__model_cruze,37.41209239437089
+cat__model_nexon ,36.933811939227596
+cat__model_cla class,34.591019663915695
+cat__model_x1,31.986856447316388
+cat__model_yaris,31.14827305061221
+cat__model_spark,28.797639806477616
+cat__model_enjoy,23.892550897468908
+cat__model_tigor,23.469963793738337
+cat__model_s cross,23.43840351562502
+cat__model_new figo,22.04761637280216
+cat__city_lucknow,21.757766407143812
+cat__model_brio,20.747047144770665
+cat__model_laura,20.02014936612321
+cat__model_figo aspire,19.418568987162566
+cat__model_sunny,18.946292292053666
+cat__model_a star,18.155447012416644
+cat__model_venue,17.737478770148904
+cat__model_city zx,16.93148223035341
+cat__make_nissan,16.727955088624423
+cat__model_xl6,16.614223892227894
+cat__model_gla class,15.691313635272007
+cat__model_octavia,15.512362067553292
+cat__model_rapid,15.131610723929432
+cat__model_bolero,14.134812477185509
+cat__model_a6,13.567114640004977
+cat__model_terrano,12.578116648366848
+cat__model_celerio x,11.974212511693597
+cat__model_mobilio,10.778006568253561
+cat__model_wr-v,10.669720351367385
+cat__model_zest,8.651112680350847
+cat__model_s presso,8.29074044466325
+cat__model_wagon r stingray,7.076661508530416
+cat__model_beat,5.812600072750312
+cat__model_omni,4.531140764445837
+cat__model_wagon r,4.215145259422228
+cat__model_xuv 3oo,3.7547434455096025
+cat__fuel_type_electric,3.7288892605544985
+cat__model_thar,3.620811009424057
+cat__fuel_type_petrol & lpg,3.54706747786726
+cat__model_indigo cs,3.5464104588260783
+cat__city_kolkata,3.483493552557879
+cat__make_ssangyong,3.4661314241104577
+cat__model_rexton,2.694695942602924
+cat__model_tucson new,2.3974727142417858
+cat__model_grand punto,2.1061077287705636
+cat__model_yeti,1.925917784861653
+cat__model_fiesta,1.9210743708817593
+cat__model_zen,1.85919673432489
+cat__make_volvo,1.7501283173258106
+cat__model_xylo,1.5397920254797175
+cat__make_mahindra renault,1.5181297264841285
+cat__model_logan,1.4480487948301914
+cat__model_fiesta classic,1.4400155468182112
+cat__model_fabia,1.3492684096302825
+cat__model_go plus,1.1463774818629289
+cat__model_wagon r duo,1.040718620528747
+cat__model_micra active,0.8736580288115683
+cat__make_fiat,0.6607710827720694
+cat__model_punto evo,0.5356187845902726
+cat__model_br-v,0.47106353692731123
+cat__model_indica v2,0.43266574853175876
+cat__model_indica vista,0.4089591078875098
+cat__model_santro,0.31775737144028116
+cat__model_micra,0.27580308487550953
+cat__model_e 20,0.2740041954259698
+cat__model_getz prime,0.18942626232348475
+cat__model_bolt,0.04874848769100304
+cat__model_corolla,0.032127330618773556
+cat__make_jaguar,0.0
+cat__make_isuzu,0.0
+cat__model_cls class,0.0
+cat__model_d-max v cross,0.0
+cat__model_aveo u va,0.0
+cat__model_captur,0.0
+cat__model_astra,0.0
+cat__model_b class,0.0
+cat__model_crv,0.0
+cat__make_mitsubishi,0.0
+cat__make_opel,0.0
+cat__model_a class,0.0
+cat__model_800,0.0
+cat__model_fluence,0.0
+cat__model_esteem,0.0
+cat__model_evalia,0.0
+cat__model_aria,0.0
+cat__model_aura,0.0
+cat__model_s60,0.0
+cat__model_safari storme,0.0
+cat__model_sail uva,0.0
+cat__model_sonata transform,0.0
+cat__model_scala,0.0
+cat__model_santa fe,0.0
+cat__model_nuvosport,0.0
+cat__model_pulse,0.0
+cat__model_linea,0.0
+cat__model_lodgy,0.0
+cat__model_mu-7,0.0
+cat__model_kicks,0.0
+cat__model_ikon,0.0
+cat__model_indica ev2,0.0
+cat__model_manza,0.0
+cat__model_ml class,0.0
+cat__model_indigo ecs,0.0
+cat__model_punto pure ,0.0
+cat__model_reva,0.0
+cat__model_passat,0.0
+cat__model_outlander,0.0
+cat__model_optra magnum,0.0
+cat__model_sumo gold,0.0
+cat__model_xc60,0.0
+cat__model_xj l,0.0
+cat__model_x3,0.0
+cat__model_zs ev,0.0
