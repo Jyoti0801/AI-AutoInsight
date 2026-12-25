@@ -5,7 +5,7 @@ scikit-learn==1.9.0
 matplotlib
 seaborn
 plotly
-streamlit==1.43.1
+streamlit==1.62.0
 openpyxl
 xgboost
 catboost
