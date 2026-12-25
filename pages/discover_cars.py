@@ -1601,35 +1601,45 @@ with listing_col:
                                 help="Remove from wishlist" if saved else "Save to wishlist",
                             )
 
-                        left, right = st.columns(2)
+                                                # View Price AI
+                        if st.button(
+                            "View Price AI",
+                            key=f"predict_{index}",
+                            type="primary",
+                            use_container_width=True
+                        ):
+                            ss["selected_car_record"] = int(index)
+                            go_to(
+                                ["pages/price_prediction.py", "pages/predict_price.py"],
+                                "The Price Predictor page was not found.",
+                            )
 
-                        with left:
-                            if st.button("View Price AI", key=f"predict_{index}",
-                                         type="primary", use_container_width=True):
-                                # The prediction page reads this record index
-                                # and runs the existing trained model.
-                                ss["selected_car_record"] = int(index)
-                                go_to(
-                                    ["pages/price_prediction.py", "pages/predict_price.py"],
-                                    "The Price Predictor page was not found.",
-                                )
+                        # Compare button
+                        picks = ss["cmp_pick"]
 
-                        with right:
-                            picks = ss["cmp_pick"]
-                            if index in picks:
-                                with st.container(key=f"aai-cmp-on-{index}"):
-                                    st.button("✓ Added", key=f"compare_{index}",
-                                              on_click=toggle_compare_cb, args=(index,),
-                                              use_container_width=True)
-                            elif len(picks) >= MAX_COMPARE:
-                                with st.container(key=f"aai-cmp-max-{index}"):
-                                    st.button(f"Limit {MAX_COMPARE}", key=f"compare_{index}",
-                                              disabled=True, use_container_width=True)
-                            else:
-                                with st.container(key=f"aai-cmp-{index}"):
-                                    st.button("＋ Compare", key=f"compare_{index}",
-                                              on_click=toggle_compare_cb, args=(index,),
-                                              use_container_width=True)
+                        if index in picks:
+                            st.button(
+                                "✓ Added",
+                                key=f"compare_{index}",
+                                on_click=toggle_compare_cb,
+                                args=(index,),
+                                use_container_width=True
+                            )
+                        elif len(picks) >= MAX_COMPARE:
+                            st.button(
+                                f"Limit {MAX_COMPARE}",
+                                key=f"compare_{index}",
+                                disabled=True,
+                                use_container_width=True
+                            )
+                        else:
+                            st.button(
+                                "＋ Compare",
+                                key=f"compare_{index}",
+                                on_click=toggle_compare_cb,
+                                args=(index,),
+                                use_container_width=True
+                            )
 
         st.write("")
 
