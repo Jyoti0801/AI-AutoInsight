@@ -303,67 +303,176 @@ PAGE_CSS = """
 }
 .st-key-aai-chips button:hover { background: #D5E7DA; border-color: #064E43; }
 
+
 /* ---------- cards ---------- */
 [class*="st-key-aai-card-"] {
-    background: #fff; border: 1px solid #E8E4D8; border-radius: 16px;
-    padding: 8px 8px 14px; position: relative;
+    background: #fff;
+    border: 1px solid #E8E4D8;
+    border-radius: 16px;
+    padding: 10px;
+    position: relative;
     box-shadow: 0 4px 16px rgba(6,78,67,.07);
+    box-sizing: border-box;
+    min-width: 0;
+    overflow: hidden;
 }
+
+[class*="st-key-aai-card-"] *,
+[class*="st-key-aai-card-"] *::before,
+[class*="st-key-aai-card-"] *::after {
+    box-sizing: border-box;
+}
+
 .aai-img {
     position: relative;
-    width: 100% !important;
-    height: 180px !important;
-    aspect-ratio: unset !important;
+    width: 100%;
+    height: 180px;
     border-radius: 12px;
     overflow: hidden;
     background: #EEF0EA;
 }
 
 .aai-img img {
-    width: 100% !important;
-    height: 100% !important;
-    object-fit: cover !important;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
     display: block;
 }
+
 .aai-noimg {
-    width: 100%; height: 100%; display: flex; align-items: center;
-    justify-content: center; font-size: 42px; color: #9AA89F;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 42px;
+    color: #9AA89F;
 }
-.aai-badges { position: absolute; top: 10px; left: 10px; display: flex; gap: 6px; }
+
+.aai-badges {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    display: flex;
+    gap: 6px;
+}
+
 .aai-badge {
-    background: rgba(255,255,255,.94); color: #064E43; font-size: 12px;
-    font-weight: 600; padding: 4px 10px; border-radius: 999px;
+    background: rgba(255,255,255,.94);
+    color: #064E43;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 999px;
 }
+
 .aai-badge.cert { background: #E6F0E4; }
-.aai-name { font-size: 18px; font-weight: 700; color: #18332E; margin: 12px 6px 2px; }
-.aai-specs { font-size: 13px; color: #56635F; margin: 0 6px 6px; }
-.aai-price { font-size: 24px; font-weight: 800; color: #064E43; margin: 0 6px 10px; }
-.aai-credit { font-size: 10px; color: #8A938F; margin: 6px 6px 0; }
+
+.aai-name {
+    font-size: 18px;
+    font-weight: 700;
+    color: #18332E;
+    margin: 12px 4px 2px;
+    overflow-wrap: anywhere;
+}
+
+.aai-specs {
+    font-size: 13px;
+    color: #56635F;
+    margin: 0 4px 6px;
+    overflow-wrap: anywhere;
+}
+
+.aai-price {
+    font-size: 24px;
+    font-weight: 800;
+    color: #064E43;
+    margin: 0 4px 10px;
+    overflow-wrap: anywhere;
+}
+
+.aai-credit {
+    font-size: 10px;
+    color: #8A938F;
+    margin: 6px 4px 0;
+}
+
 .aai-credit a { color: #8A938F; }
 
+
+/* ---------- wishlist heart ---------- */
 [class*="st-key-aai-heart-"] {
-    position: absolute; top: 16px; right: 16px; z-index: 5; width: 36px !important;
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    z-index: 5;
+    width: 36px !important;
 }
+
 [class*="st-key-aai-heart-"] button {
-    width: 34px !important; height: 34px !important; min-height: 34px !important;
-    padding: 0 !important; border-radius: 50% !important; background: #fff !important;
-    border: none !important; color: #064E43 !important; font-size: 18px !important;
+    width: 34px !important;
+    height: 34px !important;
+    min-height: 34px !important;
+    padding: 0 !important;
+    border-radius: 50% !important;
+    background: #fff !important;
+    border: none !important;
+    color: #064E43 !important;
+    font-size: 18px !important;
     box-shadow: 0 1px 6px rgba(0,0,0,.18) !important;
 }
-[class*="st-key-aai-heart-on-"] button { color: #C0392B !important; }
 
-[class*="st-key-aai-card-"] [data-testid="stHorizontalBlock"] { flex-wrap: nowrap !important; }
-[class*="st-key-aai-card-"] [data-testid="stColumn"] { min-width: 0 !important; flex: 1 1 0 !important; }
-[class*="st-key-aai-card-"] button { border-radius: 10px; height: 44px; font-weight: 600; }
-[class*="st-key-aai-card-"] [data-testid="stBaseButton-primary"] {
-    background: #064E43; color: #fff; border: none;
+[class*="st-key-aai-heart-"] button {
+    font-family: Arial, sans-serif !important;
+    font-size: 20px !important;
+    font-weight: 400 !important;
+    border-radius: 50% !important;
+} 
+[class*="st-key-aai-heart-on-"] button {
+    color: #C0392B !important;
 }
-[class*="st-key-aai-card-"] [data-testid="stBaseButton-primary"]:hover { background: #087A65; }
-[class*="st-key-aai-card-"] [data-testid="stBaseButton-secondary"] {
-    background: #fff; color: #064E43; border: 1.5px solid #064E43;
+
+
+[class*="st-key-aai-heart-on-"] button {
+    color: #C0392B !important;
 }
-[class*="st-key-aai-cmp-on-"] button { background: #E3EEE6 !important; }
-[class*="st-key-aai-heart-"] [data-testid="stBaseButton-secondary"] { border: none; }
+
+[class*="st-key-aai-card-"] [data-testid="stHorizontalBlock"] {
+    display: flex;
+    flex-wrap: nowrap !important;
+    gap: 8px;
+    width: 100%;
+}
+
+[class*="st-key-aai-card-"] [data-testid="stColumn"] {
+    min-width: 0 !important;
+    flex: 1 1 0 !important;
+    width: 0 !important;
+}
+
+[class*="st-key-aai-card-"] button {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+    border-radius: 10px !important;
+    min-height: 44px !important;
+    height: 44px !important;
+    padding: 0 4px !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    white-space: nowrap !important;
+}
+
+[class*="st-key-aai-cmp-on-"] button {
+    background: #E3EEE6 !important;
+}
+
+[class*="st-key-aai-heart-"] [data-testid="stBaseButton-secondary"] {
+    border: none;
+}
+
+
 
 /* ---------- pager ---------- */
 .aai-page { text-align: center; color: #44514D; padding-top: 8px; }
